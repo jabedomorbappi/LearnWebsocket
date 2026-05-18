@@ -1,0 +1,58 @@
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.connected { background-color: #d4edda; color: #155724; }
+.disconnected { background-color: #f8d7da; color: #721c24; }
+
+.echo-display {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  min-height: 40px;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  color: #2c3e50;
+  border-left: 5px solid #3498db;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.message-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.send-btn {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.send-btn:hover { background-color: #27ae60; }
